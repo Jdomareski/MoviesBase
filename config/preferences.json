@@ -1,0 +1,28 @@
+{
+  "skin": "dark",
+  "font_family": "Segoe UI",
+  "favorite_tree": "genero_localizacao",
+  "show_alphabet_bar": true,
+  "duration_format": "hours_minutes",
+  "show_list_checkboxes": true,
+  "confirm_remove": true,
+  "confirm_cancel_edit": true,
+  "follow_edited_movie": true,
+  "open_trailers_in_browser": true,
+  "field_aliases": {},
+  "folders": {
+    "images_dir": "A:/Movie Collector/Images",
+    "thumbnails_dir": "A:/Movie Collector/Thumbnails",
+    "list_item_images_dir": "A:/Movie Collector/Images/Listitemimages",
+    "backup_dir": "A:/Movie Collector/Backups",
+    "templates_dir": "A:/Movie Collector/Templates",
+    "settings_dir": "A:/Movie Collector",
+    "verify_image_paths_on_load": false
+  },
+  "prefill": {
+    "localizacao": "Novo",
+    "formato": "MKV",
+    "visto": true,
+    "set_acquisition_date_on_insert": true
+  }
+}
